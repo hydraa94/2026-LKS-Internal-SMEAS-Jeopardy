@@ -3,117 +3,180 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PulseNet Portal</title>
+<title>Deep Sea Research</title>
 <style>
     :root {
-        --bg: #0b0e14;
-        --bg-alt: #11151f;
-        --card: #141924;
-        --border: #232a3a;
-        --accent: #6ee7ff;
-        --accent2: #a78bfa;
-        --text: #dbe4f0;
-        --text-dim: #7b8497;
+        --text-primary: #ffffff;
+        --text-secondary: rgba(255, 255, 255, 0.65);
+        --accent: #00d4ff;
+        --accent-glow: rgba(0, 212, 255, 0.4);
+        --glass-bg: rgba(10, 20, 35, 0.45);
+        --glass-border: rgba(255, 255, 255, 0.12);
     }
-    * { box-sizing: border-box; }
+    
+    * { 
+        box-sizing: border-box; 
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    
     body {
         margin: 0;
         min-height: 100vh;
-        background:
-            radial-gradient(circle at 15% 20%, rgba(110,231,255,0.08), transparent 40%),
-            radial-gradient(circle at 85% 80%, rgba(167,139,250,0.08), transparent 40%),
-            var(--bg);
-        color: var(--text);
-        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-        background-image:
-            linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-        background-size: 32px 32px;
+        /* High-quality deep sea background with an elegant dark overlay for text readability */
+        background: 
+            linear-gradient(180deg, rgba(2, 6, 12, 0.6) 0%, rgba(2, 6, 12, 0.85) 100%),
+            url('https://images.unsplash.com/photo-1582967788606-a171c1080cb0?auto=format&fit=crop&q=80&w=2500') no-repeat center center fixed;
+        background-size: cover;
+        color: var(--text-primary);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
+
     header {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        padding: 22px 48px;
-        border-bottom: 1px solid var(--border);
-        background: rgba(11,14,20,0.85);
-        backdrop-filter: blur(6px);
+        padding: 18px 48px;
+        border-bottom: 1px solid var(--glass-border);
+        background: rgba(4, 10, 18, 0.5);
+        backdrop-filter: saturate(150%) blur(24px);
+        -webkit-backdrop-filter: saturate(150%) blur(24px);
         position: sticky;
         top: 0;
+        z-index: 10;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
     }
     
     .logo {
-        font-family: 'Consolas', monospace;
-        font-size: 1.3rem;
+        font-size: 1.25rem;
         font-weight: 700;
-        letter-spacing: 0.5px;
-        background: linear-gradient(90deg, var(--accent), var(--accent2));
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
+        letter-spacing: -0.3px;
+        color: var(--text-primary);
+        display: flex;
+        align-items: center;
+        gap: 8px;
     }
-    .logo span { color: var(--text-dim); font-weight: 400; }
+
+    /* Subtle glowing indicator next to logo */
+    .logo::before {
+        content: "";
+        display: block;
+        width: 10px;
+        height: 10px;
+        background-color: var(--accent);
+        border-radius: 50%;
+        box-shadow: 0 0 12px var(--accent-glow);
+    }
+    
+    .logo span { 
+        color: var(--text-secondary); 
+        font-weight: 400; 
+    }
+
     nav a {
-        color: var(--text-dim);
+        color: var(--text-secondary);
         text-decoration: none;
-        margin-left: 28px;
-        font-size: 0.92rem;
-        padding: 6px 4px;
-        border-bottom: 2px solid transparent;
-        transition: all 0.2s ease;
+        margin-left: 36px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
-    nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    nav a:hover { 
+        color: var(--accent); 
+        text-shadow: 0 0 10px var(--accent-glow);
+    }
+
     main {
-        max-width: 880px;
-        margin: 60px auto;
+        max-width: 760px;
+        margin: 100px auto;
         padding: 0 24px;
     }
-    .hero { text-align: center; margin-bottom: 40px; }
-    .hero h1 { font-size: 2.1rem; margin-bottom: 8px; }
-    .hero p { color: var(--text-dim); }
+
+    .hero { 
+        text-align: center; 
+        margin-bottom: 64px; 
+    }
+    
+    .hero h1 { 
+        font-size: 3.8rem; 
+        margin-bottom: 16px; 
+        font-weight: 800;
+        letter-spacing: -1.5px;
+        color: var(--text-primary);
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    
+    .hero p { 
+        color: var(--text-secondary); 
+        font-size: 1.25rem; 
+        font-weight: 400;
+        letter-spacing: -0.2px;
+    }
+    
     .pill {
         display: inline-block;
-        font-family: monospace;
-        font-size: 0.72rem;
+        font-family: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.75rem;
         color: var(--accent);
-        border: 1px solid var(--border);
-        background: var(--bg-alt);
-        padding: 4px 10px;
-        border-radius: 999px;
-        margin-bottom: 16px;
+        background: rgba(0, 212, 255, 0.08);
+        border: 1px solid rgba(0, 212, 255, 0.3);
+        padding: 6px 16px;
+        border-radius: 30px;
+        margin-bottom: 24px;
         letter-spacing: 0.5px;
+        box-shadow: 0 0 15px rgba(0, 212, 255, 0.1);
     }
+
     .card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 36px 40px;
-        box-shadow: 0 10px 40px rgba(0,0,0,0.35);
-        position: relative;
-        overflow: hidden;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        border-radius: 24px;
+        padding: 48px;
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        backdrop-filter: saturate(180%) blur(30px);
+        -webkit-backdrop-filter: saturate(180%) blur(30px);
     }
-    .card::before {
-        content: "";
-        position: absolute;
-        top: 0; left: 0; right: 0;
-        height: 3px;
-        background: linear-gradient(90deg, var(--accent), var(--accent2));
+
+    .card h2 { 
+        margin-top: 0; 
+        font-size: 1.5rem;
+        font-weight: 600;
+        letter-spacing: -0.5px;
+        color: var(--text-primary);
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
     }
-    .card h2 { margin-top: 0; color: var(--accent); }
-    .card p { line-height: 1.7; }
+
+    .card p { 
+        line-height: 1.7; 
+        color: var(--text-secondary);
+        font-size: 1.05rem;
+        margin-bottom: 20px;
+    }
+
+    .card p:last-child {
+        margin-bottom: 0;
+    }
+
     .card code {
-        background: var(--bg-alt);
-        border: 1px solid var(--border);
-        padding: 2px 6px;
-        border-radius: 4px;
-        font-size: 0.88em;
-        color: var(--accent2);
+        background: rgba(0, 0, 0, 0.4);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 3px 8px;
+        border-radius: 6px;
+        font-family: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.9em;
+        color: var(--accent);
     }
+
     footer {
         text-align: center;
-        color: var(--text-dim);
-        font-size: 0.8rem;
-        padding: 30px;
+        color: rgba(255, 255, 255, 0.4);
+        font-size: 0.85rem;
+        padding: 60px 24px;
+        margin-top: 40px;
     }
 </style>
 <!-- scratch note to self, don't forget: LKS{5pr34d3d_4c -->
@@ -121,7 +184,7 @@
 <body>
 
 <header>
-    <div class="logo">PulseNet<span>.portal</span></div>
+    <div class="logo">Oceanic<span>.research</span></div>
     <nav>
         <a href="#">Home</a>
         <a href="#">About</a>
@@ -137,15 +200,15 @@
 <main>
     <div class="hero">
         <div class="pill">v0.9.3-beta &mdash; internal staging</div>
-        <h1>Welcome to PulseNet Portal</h1>
+        <h1>Deep Sea Research Tour</h1>
         <p>A lightweight community dashboard. Still under construction.</p>
     </div>
 
     <div class="card">
         <h2>Home</h2>
         <p>
-            PulseNet Portal is our new internal dashboard, currently being
-            rolled out to staff. Most modules are still placeholders while
+            The Research Portal is our new internal dashboard, currently being
+            rolled out to tour staff. Most modules are still placeholders while
             the dev team finishes the backend integration.
         </p>
         <p>
@@ -155,7 +218,7 @@
 </main>
 
 <footer>
-    &copy; 2026 PulseNet Labs &mdash; staging build, not for production use.
+    &copy; 2026 Deep Sea Research Labs &mdash; staging build, not for production use.
 </footer>
 
 <!--
