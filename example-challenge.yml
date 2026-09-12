@@ -1,0 +1,32 @@
+name: "Judul Soal"
+author: "nama-pembuat"
+category: web        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Deskripsi soal yang tampil ke peserta.
+value: 100           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
+
+flags:
+    - LKS{contoh_flag_disini}
+
+tags:
+    - web
+    - easy
+
+files:
+    - dist/chall
+
+hints:
+    - "hint pertama (opsional)"
+
+state: hidden
+
+requirements: []
+next: null
+module: null
