@@ -1,0 +1,24 @@
+name: "roulette"
+category: Reverse Engineering
+description: |-
+  welcome to android rev!!
+
+  author: hyoon
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{c0n9r4t5_f0r_s0lv1n9_th15_b4by_r3v!!!}
+
+tags:
+  - easy  
+
+files:
+  - dist/chall.7z
+
+state: hidden
+
+version: "0.1"

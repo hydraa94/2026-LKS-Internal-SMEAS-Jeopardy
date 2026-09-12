@@ -1,0 +1,26 @@
+name: "roulette"
+category: Reverse Engineering
+description: |-
+  should  be pretty easy if you understand js, or xor
+  *notes: you could solve this both locally and remotely, it will work just the same
+
+  author: hyoon
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{w0w_y0u_4r3_5p33dy!}
+
+tags:
+  - easy
+  - js 
+
+files:
+  - dist/chall.7z
+
+state: hidden
+
+version: "0.1"

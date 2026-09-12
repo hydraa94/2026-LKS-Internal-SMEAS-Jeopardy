@@ -1,0 +1,6 @@
+services:
+  chall:
+    build: .
+    ports:
+      - "11101:80"
+    restart: unless-stopped

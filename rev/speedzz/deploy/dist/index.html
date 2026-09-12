@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLICK_RUSH</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #f0ede6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Courier Prime', monospace;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 11px;
+  color: #777;
+  letter-spacing: 1px;
+  margin-bottom: 26px;
+}
+
+#count { font-size: 34px; font-weight: 700; margin-bottom: 6px; }
+#bar { width: 260px; height: 8px; background: #ddd; margin-bottom: 22px; }
+#bar > div { height: 100%; width: 100%; background: #1a1a1a; }
+
+button {
+  background: #1a1a1a;
+  color: #f0ede6;
+  border: none;
+  font-family: 'Courier Prime', monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 16px 34px;
+  cursor: pointer;
+}
+button:hover { background: #444; }
+
+#msg {
+  margin-top: 22px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: transparent;
+  min-height: 20px;
+  text-align: center;
+}
+#msg.correct { color: #1a6a1a; }
+#msg.wrong   { color: #aa1a1a; }
+</style>
+</head>
+<body>
+
+<h1>CLICK_RUSH</h1>
+<div class="sub">300 clicks. 5 seconds. go.</div>
+<div id="count">0 / 300</div>
+<div id="bar"><div id="barFill"></div></div>
+<button id="btn">CLICK</button>
+<div id="msg">·</div>
+
+<script>
+const TARGET = 300;
+const TIME_MS = 5000;
+const KEY = 0x5A;
+const CIPHER = [22,17,9,33,45,106,45,5,35,106,47,5,110,40,105,5,111,42,105,105,62,35,123,39];
+
+let clicks = 0;
+let timeLeft = TIME_MS;
+let ticking = null;
+
+const btn = document.getElementById('btn');
+const countEl = document.getElementById('count');
+const barFill = document.getElementById('barFill');
+const msgEl = document.getElementById('msg');
+
+btn.addEventListener('click', () => {
+  if (ticking === null) startTimer();
+  clicks++;
+  countEl.textContent = `${clicks} / ${TARGET}`;
+  if (clicks >= TARGET) win();
+});
+
+function startTimer() {
+  ticking = setInterval(() => {
+    timeLeft -= 50;
+    barFill.style.width = Math.max(0, (timeLeft / TIME_MS) * 100) + '%';
+    if (timeLeft <= 0) fail();
+  }, 50);
+}
+
+function fail() {
+  clearInterval(ticking);
+  ticking = null;
+  clicks = 0;
+  timeLeft = TIME_MS;
+  countEl.textContent = `0 / ${TARGET}`;
+  barFill.style.width = '100%';
+  msgEl.textContent = 'TOO SLOW';
+  msgEl.className = 'wrong';
+}
+
+function win() {
+  clearInterval(ticking);
+  msgEl.textContent = CIPHER.map(b => String.fromCharCode(b ^ KEY)).join('');
+  msgEl.className = 'correct';
+}
+</script>
+</body>
+</html>
