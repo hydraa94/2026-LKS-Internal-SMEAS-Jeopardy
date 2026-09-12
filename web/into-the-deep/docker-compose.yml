@@ -1,0 +1,13 @@
+name: into-the-deep
+services:
+  into-the-deep:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: web-into-the-deep
+
+    restart: unless-stopped
+
+    ports:
+      - "1308:80"

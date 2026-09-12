@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PulseNet Portal</title>
+<style>
+    :root {
+        --bg: #0b0e14;
+        --bg-alt: #11151f;
+        --card: #141924;
+        --border: #232a3a;
+        --accent: #6ee7ff;
+        --accent2: #a78bfa;
+        --text: #dbe4f0;
+        --text-dim: #7b8497;
+    }
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+            radial-gradient(circle at 15% 20%, rgba(110,231,255,0.08), transparent 40%),
+            radial-gradient(circle at 85% 80%, rgba(167,139,250,0.08), transparent 40%),
+            var(--bg);
+        color: var(--text);
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        background-image:
+            linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+        background-size: 32px 32px;
+    }
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 22px 48px;
+        border-bottom: 1px solid var(--border);
+        background: rgba(11,14,20,0.85);
+        backdrop-filter: blur(6px);
+        position: sticky;
+        top: 0;
+    }
+    
+    .logo {
+        font-family: 'Consolas', monospace;
+        font-size: 1.3rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .logo span { color: var(--text-dim); font-weight: 400; }
+    nav a {
+        color: var(--text-dim);
+        text-decoration: none;
+        margin-left: 28px;
+        font-size: 0.92rem;
+        padding: 6px 4px;
+        border-bottom: 2px solid transparent;
+        transition: all 0.2s ease;
+    }
+    nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    main {
+        max-width: 880px;
+        margin: 60px auto;
+        padding: 0 24px;
+    }
+    .hero { text-align: center; margin-bottom: 40px; }
+    .hero h1 { font-size: 2.1rem; margin-bottom: 8px; }
+    .hero p { color: var(--text-dim); }
+    .pill {
+        display: inline-block;
+        font-family: monospace;
+        font-size: 0.72rem;
+        color: var(--accent);
+        border: 1px solid var(--border);
+        background: var(--bg-alt);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+        letter-spacing: 0.5px;
+    }
+    .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 36px 40px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+        position: relative;
+        overflow: hidden;
+    }
+    .card::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+    .card h2 { margin-top: 0; color: var(--accent); }
+    .card p { line-height: 1.7; }
+    .card code {
+        background: var(--bg-alt);
+        border: 1px solid var(--border);
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.88em;
+        color: var(--accent2);
+    }
+    footer {
+        text-align: center;
+        color: var(--text-dim);
+        font-size: 0.8rem;
+        padding: 30px;
+    }
+</style>
+<!-- scratch note to self, don't forget: LKS{5pr34d3d_4c -->
+</head>
+<body>
+
+<header>
+    <div class="logo">PulseNet<span>.portal</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!--
+    dev note: crawlers keep hammering staging with random paths, added a
+    robots.txt to keep them off the folders that aren't ready yet.
+-->
+
+<main>
+    <div class="hero">
+        <div class="pill">v0.9.3-beta &mdash; internal staging</div>
+        <h1>Welcome to PulseNet Portal</h1>
+        <p>A lightweight community dashboard. Still under construction.</p>
+    </div>
+
+    <div class="card">
+        <h2>Home</h2>
+        <p>
+            PulseNet Portal is our new internal dashboard, currently being
+            rolled out to staff. Most modules are still placeholders while
+            the dev team finishes the backend integration.
+        </p>
+        <p>
+            Nothing to see here yet — check back once staging is stable.
+        </p>
+    </div>
+</main>
+
+<footer>
+    &copy; 2026 PulseNet Labs &mdash; staging build, not for production use.
+</footer>
+
+<!--
+    (did you know robots.txt tells crawlers where NOT to look? funny how
+    that's usually a great place to start looking)
+-->
+
+</body>
+</html>

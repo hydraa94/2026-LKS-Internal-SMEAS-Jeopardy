@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /.htaccess
+Disallow: /notes/
+Disallow: /old-backup/
+
+# r055_7h3_d3
+
+# did you know that Apache servers use .htaccess for per-directory
+# config (redirects, access rules, etc)? by default Apache also refuses
+# to *serve* that file over HTTP for security — worth checking if that
+# protection is actually still in place here

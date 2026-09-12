@@ -1,0 +1,15 @@
+Options -Indexes
+ErrorDocument 404 /index.html
+
+# --- staging config, remove before real launch ---
+# reminder: someone stripped the default "deny .ht*" block out of
+# httpd.conf while debugging rewrite rules last week and never put it
+# back, which is why this file is even reachable over HTTP right now.
+# fix before prod.
+#
+# 3p_5e4573m}
+#
+# also: /old-backup/ still has last month's dump, need to delete that
+#
+# psst — three notes were scattered around on purpose, not two. hope you
+# grabbed all of them before piecing this together
