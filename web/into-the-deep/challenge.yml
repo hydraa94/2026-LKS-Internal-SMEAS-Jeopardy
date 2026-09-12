@@ -1,25 +1,26 @@
 name: "Into The Deep"
 author: "hidoraa"
-category: web        # web | reverse | crypto | forensics | pwn | misc
+category: web # web | reverse | crypto | forensics | pwn | misc
 description: |
   Deskripsi soal yang tampil ke peserta.
-value: 100           # easy: 100 | medium: 250 | hard: 500
+value: 100 # easy: 100 | medium: 250 | hard: 500
 type: standard
 
-connection_info: null   # contoh: "nc 194.164.148.36 1337"
+#TODO: add connection info later
+connection_info: null # contoh: "nc 194.164.148.36 1337"
 
 attempts: 0
 
 logic: any
 
 flags:
-    - LKS{5pr34d3d_4cr055_7h3_d33p_5e4573m}
+  - LKS{5pr34d3d_4cr055_7h3_d33p_5e4573m}
 
 tags:
-    - web
-    - baby
-    - source code disclosure
-    - reconnaissance
+  - web
+  - baby
+  - source code disclosure
+  - reconnaissance
 
 files: null
 
