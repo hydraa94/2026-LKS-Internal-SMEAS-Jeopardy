@@ -1,0 +1,34 @@
+name: "Sanity Check"
+author: "hidoraa"
+category: misc # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Welcome to LKS Cyber Security!
+  First, please read this guidebook carefully.
+  Unravel the hidden secret beneath it.
+value: 100 # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: null # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
+
+flags:
+  - LKS{contoh_flag_disini}
+
+tags:
+  - web
+  - easy
+
+#TODO: ADD FILE KISI-KISI/JUKNIS
+files: null
+
+hints:
+  - "hint pertama (opsional)"
+
+state: hidden
+
+requirements: []
+next: null
+module: null
