@@ -6,7 +6,7 @@ description: |-
   author: hyoon
 
 ##### DON'T CHANGE
-value: 500
+value: 250
 type: standard
 ##### DON'T CHANGE
 
@@ -14,7 +14,7 @@ flags:
   - LKS{c0n9r4t5_f0r_s0lv1n9_th15_b4by_r3v!!!}
 
 tags:
-  - easy  
+  - medium 
 
 files:
   - dist/chall.7z

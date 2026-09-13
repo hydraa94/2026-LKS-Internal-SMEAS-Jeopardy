@@ -7,7 +7,7 @@ description: |-
   author: hyoon
 
 ##### DON'T CHANGE
-value: 500
+value: 100
 type: standard
 ##### DON'T CHANGE
 
@@ -16,7 +16,7 @@ flags:
 
 tags:
   - easy
-  - js 
+  - js
 
 files:
   - dist/chall.7z
