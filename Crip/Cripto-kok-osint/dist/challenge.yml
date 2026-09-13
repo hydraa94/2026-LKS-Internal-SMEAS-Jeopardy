@@ -1,0 +1,25 @@
+name: "Cripto-kok-osint"
+category: Cripto
+description: |-
+ im sorry gays ini sebenarnya challenge osint tapi aku ga bisa bikin challenge osint yang bagus jadi aku bikin challenge cripto aja
+ dan ini adalah challenge yang aku dapat inspirasi di lombanya UI aowkaowkaokwaokowa
+
+  author: Param
+
+##### DON'T CHANGE
+value: 500
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{OH_ANDIN_MENGAPA_KAMU_BEGITU_CANTIK_andin_cinta_aku_aku_cinta_andin}
+tags:
+  - hard
+  - statis
+
+files:
+  - flags.txt
+
+state: hidden
+
+version: "0.1"

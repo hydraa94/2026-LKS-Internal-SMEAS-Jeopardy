@@ -1,0 +1,4 @@
+Flag part 1= TEtTe09IX0FORElOX0
+kubantu ya ini tuh full decode base64 flagnya
+kalau kamu solve "encrypt didalam encrypt" gampang sih harusnya soalnya ada disitu semua petunjuk dpt part 2 dan untuk flag terakhir itu gk di encrypt jadi harusnya kalian bisalah mwheeheh
+dan untuk kalau kamu yang belum ngerjain "encrypt didalam encrypt" cari instagram probset ini jangan lupa follow @rawidyadhana ini untuk mencari flag part 2 ya ->   https://www.instagram.com/p/DdPO_fvzBpT/?stkn=MXI1NG4wbzIwcHNkaw== dan post nya ini baru banget lah pokoknya itu aja sih petunjuknya

@@ -1,0 +1,24 @@
+name: "Encrypt-didalam-encrypt"
+category: Cripto
+description: |-
+  Encrypt-didalam-encrypt-didalam-encrypt
+
+  author: Param
+
+##### DON'T CHANGE
+value: 100
+type: standard
+##### DON'T CHANGE
+
+flags:
+  - LKS{w3ktu_s2lve_in1_tol0ng_ch3t_sury2_itu_g4y}
+tags:
+  - easy
+  - dynamic
+
+files:
+  - flags.txt
+
+state: hidden
+
+version: "0.1"

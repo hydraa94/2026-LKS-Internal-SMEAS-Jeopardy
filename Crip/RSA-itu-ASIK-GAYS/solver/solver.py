@@ -1,0 +1,17 @@
+from sympy import factorint
+
+# pake dcode.fr bisa sih
+
+n = 2135987035920910082395021706169552114602704668521431519410642457372739845736105345812775710666357
+e = 65537
+c = 1708102903879757238885657463840214664132381550770742814420194988309005061511889626034156891733919
+
+
+factors = factorint(n)
+p, q = list(factors.keys())
+
+phi = (p - 1) * (q - 1)
+d = pow(e, -1, phi)
+m = pow(c, d, n)
+
+print(m.to_bytes((m.bit_length() + 7) // 8, 'big').decode())
