@@ -1,8 +1,0 @@
-{
-    "chat.tools.terminal.autoApprove": {
-        "/^python -c \"import math\n\ndef is_probable_prime\\(n\\):\n    if n < 2: return False\n    for p in \\[2,3,5,7,11,13,17,19,23,29,31,37\\]:\n        if n == p: return True\n        if n % p == 0: return False\n    d = n-1; s=0\n    while d % 2 == 0:\n        s \\+= 1; d //= 2\n    for a in \\[2,3,5,7,11,13,17,19,23,29,31,37\\]:\n        if a >= n: break\n        x = pow\\(a, d, n\\)\n        if x in \\(1, n-1\\): continue\n        for _ in range\\(s-1\\):\n            x = pow\\(x, 2, n\\)\n            if x == n-1: break\n        else:\n            return False\n    return True\n\nflag = b'LKS\\{rsa_42\\}'\nmsg = int\\.from_bytes\\(flag, 'big'\\)\nstart = 10\\*\\*12 \\+ 12345\nfor p in range\\(start, start \\+ 2_000_000, 2\\):\n    if not is_probable_prime\\(p\\):\n        continue\n    for q in range\\(p\\+2, p\\+200_000, 2\\):\n        if not is_probable_prime\\(q\\):\n            continue\n        n = p\\*q\n        if n > msg and q-p < 1000:\n            e = 65537\n            c = pow\\(msg, e, n\\)\n            print\\('p=', p\\)\n            print\\('q=', q\\)\n            print\\('n=', n\\)\n            print\\('c=', c\\)\n            print\\('diff=', q-p\\)\n            raise SystemExit\nprint\\('not found'\\)\"$/": {
-            "approve": true,
-            "matchCommandLine": true
-        }
-    }
-}
