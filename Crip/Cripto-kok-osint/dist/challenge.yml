@@ -15,7 +15,7 @@ flags:
   - LKS{OH_ANDIN_MENGAPA_KAMU_BEGITU_CANTIK_andin_cinta_aku_aku_cinta_andin}
 tags:
   - hard
-  - statis
+  - dinamis
 
 files:
   - flags.txt
