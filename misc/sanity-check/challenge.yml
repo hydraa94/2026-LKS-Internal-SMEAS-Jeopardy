@@ -5,6 +5,8 @@ description: |
   Welcome to LKS Cyber Security!
   First, please read this guidebook carefully.
   Unravel the hidden secret beneath it.
+
+  author: hidoraa
 value: 100 # easy: 100 | medium: 250 | hard: 500
 type: standard
 
