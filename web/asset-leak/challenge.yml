@@ -30,7 +30,7 @@ tags:
   - path traversal
 
 files:
-  - chall.zip
+  - challenge.zip
 
 hints:
   - "flag.txt ada satu direktori di atas folder views/."
