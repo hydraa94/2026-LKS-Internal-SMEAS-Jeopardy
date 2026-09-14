@@ -1,0 +1,10 @@
+name: asset-leak
+services:
+  asset-leak:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: web-asset-leak
+    restart: unless-stopped
+    ports:
+      - "1309:80"

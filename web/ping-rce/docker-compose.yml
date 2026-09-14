@@ -1,0 +1,10 @@
+name: ping-rce
+services:
+  ping-rce:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: web-ping-rce
+    restart: unless-stopped
+    ports:
+      - "1310:80"

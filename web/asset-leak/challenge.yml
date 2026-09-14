@@ -1,0 +1,42 @@
+name: "Asset Leak"
+author: "hydraa94"
+category: web # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Vanguard Insights: portal publikasi riset keuangan dan buletin pasar.
+  Setiap halamannya dimuat dari berkas di folder `views/` lewat parameter
+  `page`.
+
+  Buktikan kamu bisa keluar dari folder `views/`.
+
+  `Flag path: flag.txt (web root)`
+
+  Author: hidoraa
+value: 500 # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: "http://HOST:1309"
+
+attempts: 0
+
+logic: any
+
+flags:
+  - LKS{ff17346e72542aacb56abb4307e423b5cfc16c0feefadc338df83952ebfa3a30}
+
+tags:
+  - web
+  - hard
+  - lfi
+  - path traversal
+
+files:
+  - chall.zip
+
+hints:
+  - "flag.txt ada satu direktori di atas folder views/."
+
+state: hidden
+
+requirements: []
+next: null
+module: null

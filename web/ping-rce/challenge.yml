@@ -1,0 +1,38 @@
+name: "NetPulse"
+author: "hidoraa"
+category: web # web | reverse | crypto | forensics | pwn | misc
+description: |
+  NetPulse: alat diagnostik jaringan untuk memeriksa konektivitas host.
+  Masukkan target, server akan menjalankan perintah ping-nya.
+
+  Tapi sepertinya ada sesuatu yang lebih daripada hanya sebuah fungsi 'ping' disini???
+
+  Author: hidoraa
+value: 250 # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: "http://HOST:1310"
+
+attempts: 0
+
+logic: any
+
+flags:
+  - LKS{rce_1s_n0t_m4g1c_f7958566cd9cdbca7387257c77c75760}
+
+tags:
+  - web
+  - medium
+  - rce
+  - command injection
+
+files: null
+
+hints:
+  - "Input host malah nempel langsung ke command shell."
+
+state: hidden
+
+requirements: []
+next: null
+module: null
