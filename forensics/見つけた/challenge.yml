@@ -1,0 +1,37 @@
+name: "見つけた"
+author: "Y4E3"
+category: forensics        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  2025年3月15日、テレビアニメ『無職転生 ～異世界行ったら本気だす～』の公式サイト（https://mushokutensei.jp）に対し、SQLインジェクション自動化ツール「SQLMap」を使用した攻撃が検知されました。
+
+  攻撃者は同サイトのニュース記事IDパラメータ（`?id=`）を標的とし、大量のSQLペイロードを送信しました。セキュリティチームはパケットキャプチャを解析し、攻撃者のIPアドレスを特定する必要があります。
+
+  フラグの形式：LKS{攻撃者のIPアドレス}
+value: 100           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
+
+flags:
+    - LKS{198.51.100.77}
+
+tags:
+    - forensics
+    - easy
+    - network
+
+files:
+    - dist/chall
+
+hints:
+    - null
+
+state: hidden
+
+requirements: []
+next: null
+module: null

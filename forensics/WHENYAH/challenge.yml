@@ -1,0 +1,32 @@
+name: "WHENYAH"
+author: "Y4E3"
+category: forensics        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Can i combine math and magic at the same time?
+value: 500           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
+
+flags:
+    - LKS{K4MU_K4R8IT_YA?}
+
+tags:
+    - forensics
+    - hard
+
+files:
+    - dist/chall
+
+hints:
+    - null
+
+state: hidden
+
+requirements: []
+next: null
+module: null

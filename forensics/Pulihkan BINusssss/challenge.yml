@@ -1,0 +1,33 @@
+name: "Pulihkan BINusssss"
+author: "Y4E3"
+category: forensics        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  NOOOO Pengumuman beasiswa binusku terhapus T_T
+
+value: 250           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
+
+flags:
+    - LKS{R3c0ver_I5_FUN}
+
+tags:
+    - forensics
+    - medium
+
+files:
+    - dist/chall
+
+hints:
+    - null
+
+state: hidden
+
+requirements: []
+next: null
+module: null
