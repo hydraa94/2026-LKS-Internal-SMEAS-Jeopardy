@@ -20,11 +20,10 @@ flags:
   - LKS{contoh_flag_disini}
 
 tags:
-  - web
-  - easy
+  - sanity-check
 
-#TODO: ADD FILE KISI-KISI/JUKNIS
-files: null
+files: 
+  - "dist/Kisi-kisi.pdf"
 
 hints:
   - "hint pertama (opsional)"
