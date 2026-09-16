@@ -20,10 +20,9 @@ tags:
     - hard
 
 files:
-    - dist/chall
+    - dist/MY_blog.7z
 
-hints:
-    - null
+hints: []
 
 state: hidden
 

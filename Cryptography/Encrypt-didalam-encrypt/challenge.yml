@@ -17,7 +17,7 @@ tags:
   - dynamic
 
 files:
-  - flags.txt
+  - dist/flag.txt
 
 state: hidden
 

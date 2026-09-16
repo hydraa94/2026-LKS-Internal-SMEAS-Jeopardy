@@ -21,10 +21,9 @@ tags:
     - medium
 
 files:
-    - dist/chall
+    - dist/evidence.img.gz
 
-hints:
-    - null
+hints: []
 
 state: hidden
 

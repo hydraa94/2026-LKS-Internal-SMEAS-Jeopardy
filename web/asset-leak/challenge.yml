@@ -16,7 +16,7 @@ connection_info: "http://HOST:1309"
 
 attempts: 0
 
-logic: any
+logic: anys
 
 flags:
   - LKS{ff17346e72542aacb56abb4307e423b5cfc16c0feefadc338df83952ebfa3a30}
@@ -28,7 +28,7 @@ tags:
   - path traversal
 
 files:
-  - challenge.zip
+  - dist/challenge.zip
 
 hints:
   - "flag.txt ada satu direktori di atas folder views/."
