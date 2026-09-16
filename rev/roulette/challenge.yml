@@ -1,24 +1,33 @@
 name: "roulette"
-category: Reverse Engineering
-description: |-
-  welcome to android rev!!
-
-  author: hyoon
-
-##### DON'T CHANGE
-value: 250
+author: "hyoon"
+category: reverse        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  welcome to baby android rev!!
+value: 100           # easy: 100 | medium: 250 | hard: 500
 type: standard
-##### DON'T CHANGE
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
 
 flags:
-  - LKS{c0n9r4t5_f0r_s0lv1n9_th15_b4by_r3v!!!}
+    - LKS{c0n9r4t5_f0r_s0lv1n9_th15_b4by_r3v!!!}
 
 tags:
-  - medium 
+    - reverse
+    - easy
+    - static 
 
 files:
-  - dist/chall.7z
+    - dist/chall.7z
+
+hints: 
+    - "use jadx or any other android decompiler to analyze the code, after that it should be pretty easy"
 
 state: hidden
 
-version: "0.1"
+requirements: []
+next: null
+module: null
