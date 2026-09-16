@@ -1,0 +1,7 @@
+services:
+  aligned:
+    build: .
+    container_name: pwn-aligned
+    restart: unless-stopped
+    ports:
+      - "13372:3003"

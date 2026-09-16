@@ -1,0 +1,7 @@
+services:
+  feed-me-the-stack:
+    build: .
+    container_name: pwn-feed-me-the-stack
+    restart: unless-stopped
+    ports:
+      - "13370:3003"

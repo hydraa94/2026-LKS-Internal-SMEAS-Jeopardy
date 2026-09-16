@@ -1,0 +1,41 @@
+name: "Aku mau eMBeGe"
+author: "hydraa94"
+category: pwn        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Welcome to pwn!
+
+  I'm a starving monster and I WANT MBG!!
+  The SPPG isn't enough for me...
+
+  Author: hydraa94
+value: 100           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: "nc HOST 13370"
+
+attempts: 0
+
+logic: any
+
+flags:
+  - LKS{th3_st4ck_1s_n0t_h1gh_3n0ugh}
+
+tags:
+  - pwn
+  - easy
+  - buffer overflow
+
+files:
+  - dist/feed-me-the-stack
+  - dist/feed-me-the-stack.c
+
+hints:
+  - "coba aja kasih makan sembarang"
+  - "isinya gapenting"
+  - "panjangnya terserah"
+
+state: hidden
+
+requirements: []
+next: null
+module: null

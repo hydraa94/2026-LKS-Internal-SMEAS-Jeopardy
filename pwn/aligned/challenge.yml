@@ -1,0 +1,39 @@
+name: "aligned"
+author: "hydraa94"
+category: pwn        # web | reverse | crypto | forensics | pwn | misc
+description: |
+  Selamat datang di Golden Wheel Casino!
+  Bawa lucky charm-mu, pasang taruhan, dan putar rodanya!
+
+  Author: hydraa94
+value: 500           # easy: 100 | medium: 250 | hard: 500
+type: standard
+
+connection_info: "nc HOST 13372"
+
+attempts: 0
+
+logic: any
+
+flags:
+  - LKS{6fbfc193a3d9a40650bf1f7a679d946d}
+
+tags:
+  - pwn
+  - hard
+  - ret2win
+  - stack alignment
+
+files:
+  - dist/aligned
+  - dist/aligned.c
+
+hints:
+  - "ret2win yang biasa bisa crash karena stack alignment di x86-64"
+  - "coba cari gadget ret untuk menyelesaikan masalah alignment"
+
+state: hidden
+
+requirements: []
+next: null
+module: null

@@ -1,0 +1,7 @@
+services:
+  gimme-the-flag:
+    build: .
+    container_name: pwn-gimme-the-flag
+    restart: unless-stopped
+    ports:
+      - "13371:3003"
