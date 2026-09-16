@@ -1,25 +1,33 @@
 name: "reels4lyfe"
-category: Reverse Engineering
-description: |-
+author: "hyoon"
+category: reverse        # web | reverse | crypto | forensics | pwn | misc
+description: |
   just your normal dynamic rev challenge
-
-  author: hyoon
-
-##### DON'T CHANGE
-value: 500
+value: 250           # easy: 100 | medium: 250 | hard: 500
 type: standard
-##### DON'T CHANGE
+
+connection_info: null   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
 
 flags:
-  - LKS{V_stepped_into_the_crowd,_taking_in_live_performances_at_Vogue_World:_Hollywood._Known_for_his_own_standout_fashion_moments,_he_kept_it_effortlessly_stylish_in_a_look_worthy_of_the_runway.} 
- 
+    - LKS{V_stepped_into_the_crowd,_taking_in_live_performances_at_Vogue_World:_Hollywood._Known_for_his_own_standout_fashion_moments,_he_kept_it_effortlessly_stylish_in_a_look_worthy_of_the_runway.}
+
 tags:
-  - hard
-  - dynamic
+    - reverse
+    - medium
+    - dynamic 
 
 files:
-  - dist/chall.7z
+    - dist/chall.7z
+
+hints: 
+    - "set a breakpoint before the program reset itself"
 
 state: hidden
 
-version: "0.1"
+requirements: []
+next: null
+module: null
