@@ -6,8 +6,6 @@ description: |
   Setiap halamannya dimuat dari berkas di folder `views/` lewat parameter
   `page`.
 
-  Buktikan kamu bisa keluar dari folder `views/`.
-
   `Flag path: flag.txt (web root)`
 
   Author: hidoraa
