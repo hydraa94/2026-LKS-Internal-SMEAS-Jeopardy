@@ -1,26 +1,36 @@
-name: "roulette"
-category: Reverse Engineering
-description: |-
+name: "speedzz"
+author: "hyoon"
+category: reverse        # web | reverse | crypto | forensics | pwn | misc
+description: |
   should  be pretty easy if you understand js, or xor
   *notes: you could solve this both locally and remotely, it will work just the same
-
-  author: hyoon
-
-##### DON'T CHANGE
-value: 100
+value: 500           # easy: 100 | medium: 250 | hard: 500
 type: standard
-##### DON'T CHANGE
+
+connection_info: "http://HOST:11101"   # contoh: "nc 194.164.148.36 1337"
+
+attempts: 0
+
+logic: any
 
 flags:
-  - LKS{w0w_y0u_4r3_5p33dy!}
+    - LKS{w0w_y0u_4r3_5p33dy!}
 
 tags:
-  - easy
-  - js
+    - reverse
+    - hard
+    - js
+    - obfuscation
 
 files:
-  - dist/chall.7z
+    - dist/index.html
+
+hints:
+    - "use any js prettifier to analyze the code"
+    - "you can solve this by cheating via devtools"
 
 state: hidden
 
-version: "0.1"
+requirements: []
+next: null
+module: null
