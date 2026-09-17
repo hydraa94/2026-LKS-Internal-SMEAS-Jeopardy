@@ -16,7 +16,7 @@ def conn():
         if args.GDB:
             gdb.attach(r, gdbscript=gdbscript)
     else:
-        r = remote("addr", 1337)
+        r = remote("194.164.148.36", 13372)
     return r
 
 

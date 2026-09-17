@@ -6,11 +6,11 @@ RUN apt-get update && \
     useradd -m ctf
 
 COPY dist/aligned /home/ctf/aligned
-COPY flag.txt /flag.txt
+COPY flag.txt /home/ctf/flag.txt
 
 RUN chmod 755 /home/ctf/aligned && \
-    chown root:ctf /flag.txt && \
-    chmod 440 /flag.txt
+    chown root:ctf /home/ctf/flag.txt && \
+    chmod 440 /home/ctf/flag.txt
 
 USER ctf
 WORKDIR /home/ctf
